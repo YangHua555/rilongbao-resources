@@ -16,19 +16,194 @@
                                  "title":  "TFLite CPU/GPU",
                                  "files":  [
                                                {
-                                                   "name":  "libtensorflowlite_jni.so",
-                                                   "path":  "runtimes/tflite/libtensorflowlite_jni.so",
-                                                   "size":  4475248,
-                                                   "sha256":  "3ba28ce98b0e6ab7e417b9cc8d9ad0e7e1616ef86dd83cf1ea16ef109a029fa4"
-                                               },
-                                               {
                                                    "name":  "libtensorflowlite_gpu_jni.so",
                                                    "path":  "runtimes/tflite/libtensorflowlite_gpu_jni.so",
                                                    "size":  2585168,
                                                    "sha256":  "03d7eae3457e3805d7173875e777cb7f79ccf9f837e394ebdb555415a3503c58"
+                                               },
+                                               {
+                                                   "name":  "libtensorflowlite_jni.so",
+                                                   "path":  "runtimes/tflite/libtensorflowlite_jni.so",
+                                                   "size":  4475248,
+                                                   "sha256":  "3ba28ce98b0e6ab7e417b9cc8d9ad0e7e1616ef86dd83cf1ea16ef109a029fa4"
                                                }
                                            ]
                              },
+                  "qnn-v68":  {
+                                  "title":  " Qualcomm QNN HTP V68",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v68/libQnnHtp.so",
+                                                    "size":  4158272,
+                                                    "sha256":  "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV68Skel.so",
+                                                    "path":  "runtimes/qnn-v68/libQnnHtpV68Skel.so",
+                                                    "size":  12992744,
+                                                    "sha256":  "f659d93d893aea52a63d02418cf653fca47452ac56814a39f7efed5269d1ff28"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV68Stub.so",
+                                                    "path":  "runtimes/qnn-v68/libQnnHtpV68Stub.so",
+                                                    "size":  795168,
+                                                    "sha256":  "36eeeb71d39209ec4076c85135de183eaceedde338a4ee902b685f309eb9ccd7"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v68/libQnnSystem.so",
+                                                    "size":  4125232,
+                                                    "sha256":  "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v68/libQnnTFLiteDelegate.so",
+                                                    "size":  1033864,
+                                                    "sha256":  "6629ac9508e1ef40f1a21c8b071a5ace29c1ece5e8034395aa2231ec8b0a7f18"
+                                                }
+                                            ]
+                              },
+                  "qnn-v69":  {
+                                  "title":  " Qualcomm QNN HTP V69",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v69/libQnnHtp.so",
+                                                    "size":  4158272,
+                                                    "sha256":  "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV69Skel.so",
+                                                    "path":  "runtimes/qnn-v69/libQnnHtpV69Skel.so",
+                                                    "size":  13027816,
+                                                    "sha256":  "c9ef587e500d671cab2847c39fcb89823614ccc93c4eec219b8e295453e6ebb8"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV69Stub.so",
+                                                    "path":  "runtimes/qnn-v69/libQnnHtpV69Stub.so",
+                                                    "size":  795168,
+                                                    "sha256":  "19a5f83239ccfa181414ec73c0a4bbba070780b7cab658c6852ad34ffc5e2b6a"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v69/libQnnSystem.so",
+                                                    "size":  4125232,
+                                                    "sha256":  "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v69/libQnnTFLiteDelegate.so",
+                                                    "size":  1033864,
+                                                    "sha256":  "6629ac9508e1ef40f1a21c8b071a5ace29c1ece5e8034395aa2231ec8b0a7f18"
+                                                }
+                                            ]
+                              },
+                  "qnn-v73":  {
+                                  "title":  " Qualcomm QNN HTP V73",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v73/libQnnHtp.so",
+                                                    "size":  4158272,
+                                                    "sha256":  "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV73Skel.so",
+                                                    "path":  "runtimes/qnn-v73/libQnnHtpV73Skel.so",
+                                                    "size":  13022416,
+                                                    "sha256":  "e31a64774447bcd8b01534da0731a24b420eff0f035afb074a65e84bd20b14c5"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV73Stub.so",
+                                                    "path":  "runtimes/qnn-v73/libQnnHtpV73Stub.so",
+                                                    "size":  802632,
+                                                    "sha256":  "6dda6575d5477f3a6ca8f599fbfc976e27dd7168f75c7c62ce1bca7b557d6b5c"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v73/libQnnSystem.so",
+                                                    "size":  4125232,
+                                                    "sha256":  "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v73/libQnnTFLiteDelegate.so",
+                                                    "size":  1033864,
+                                                    "sha256":  "6629ac9508e1ef40f1a21c8b071a5ace29c1ece5e8034395aa2231ec8b0a7f18"
+                                                }
+                                            ]
+                              },
+                  "qnn-v75":  {
+                                  "title":  " Qualcomm QNN HTP V75",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v75/libQnnHtp.so",
+                                                    "size":  4158272,
+                                                    "sha256":  "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV75Skel.so",
+                                                    "path":  "runtimes/qnn-v75/libQnnHtpV75Skel.so",
+                                                    "size":  13001940,
+                                                    "sha256":  "980480ac816ceb2b5d56eaeff1020cb911dfe455d9b404535b23bf2657ab3f5b"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV75Stub.so",
+                                                    "path":  "runtimes/qnn-v75/libQnnHtpV75Stub.so",
+                                                    "size":  802632,
+                                                    "sha256":  "7ba71148cf6d12f1f985962dfaef1f27c81efe9af2f014d52d678b0a782ab9e5"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v75/libQnnSystem.so",
+                                                    "size":  4125232,
+                                                    "sha256":  "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v75/libQnnTFLiteDelegate.so",
+                                                    "size":  1033864,
+                                                    "sha256":  "6629ac9508e1ef40f1a21c8b071a5ace29c1ece5e8034395aa2231ec8b0a7f18"
+                                                }
+                                            ]
+                              },
+                  "qnn-v79":  {
+                                  "title":  " Qualcomm QNN HTP V79",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v79/libQnnHtp.so",
+                                                    "size":  4158272,
+                                                    "sha256":  "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV79Skel.so",
+                                                    "path":  "runtimes/qnn-v79/libQnnHtpV79Skel.so",
+                                                    "size":  13224236,
+                                                    "sha256":  "3c2d9554d59c001fad28d43078f7df1226f4f6bdf6e88499ead972ee1282f3a5"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV79Stub.so",
+                                                    "path":  "runtimes/qnn-v79/libQnnHtpV79Stub.so",
+                                                    "size":  802632,
+                                                    "sha256":  "3792ca21a41d60db80813753f825134b6e9fcdedd83afb32b07b4afcae69902b"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v79/libQnnSystem.so",
+                                                    "size":  4125232,
+                                                    "sha256":  "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v79/libQnnTFLiteDelegate.so",
+                                                    "size":  1033864,
+                                                    "sha256":  "6629ac9508e1ef40f1a21c8b071a5ace29c1ece5e8034395aa2231ec8b0a7f18"
+                                                }
+                                            ]
+                              },
                   "qnn-v81":  {
                                   "title":  "Qualcomm QNN HTP V81",
                                   "files":  [
@@ -45,16 +220,16 @@
                                                     "sha256":  "950421ba9354c68e93fd73aaf37842d5963464292aaaf36aa327cc002a8f0064"
                                                 },
                                                 {
-                                                    "name":  "libQnnHtpV81Stub.so",
-                                                    "path":  "runtimes/qnn-v81/libQnnHtpV81Stub.so",
-                                                    "size":  755464,
-                                                    "sha256":  "f85cc467bda23b8253f085c4fa2680a1428e5b94c6c5a3e572abaa20c5b13ba1"
-                                                },
-                                                {
                                                     "name":  "libQnnHtpV81Skel.so",
                                                     "path":  "runtimes/qnn-v81/libQnnHtpV81Skel.so",
                                                     "size":  11797220,
                                                     "sha256":  "028a355cc9cd612984ea25f587aa158e05f2022e6cf966cb73363b949b718827"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV81Stub.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnHtpV81Stub.so",
+                                                    "size":  755464,
+                                                    "sha256":  "f85cc467bda23b8253f085c4fa2680a1428e5b94c6c5a3e572abaa20c5b13ba1"
                                                 },
                                                 {
                                                     "name":  "libQnnSystem.so",
@@ -67,6 +242,41 @@
                                                     "path":  "runtimes/qnn-v81/libQnnTFLiteDelegate.so",
                                                     "size":  1033856,
                                                     "sha256":  "f118774bfabf78e95239bbcdb251f084bb562c5ff2e989f5db47f6c28133a2f0"
+                                                }
+                                            ]
+                              },
+                  "qnn-v85":  {
+                                  "title":  " Qualcomm QNN HTP V85",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v85/libQnnHtp.so",
+                                                    "size":  4158272,
+                                                    "sha256":  "aaaf6f963ff6d87db516b231182b9be68893fe58498ce510f1cb4ad0c95df0ef"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV85Skel.so",
+                                                    "path":  "runtimes/qnn-v85/libQnnHtpV85Skel.so",
+                                                    "size":  14058420,
+                                                    "sha256":  "b06247fa38ffad5b8c55a83ff7d4b5500a69282944c0942253fb57b38eaf6b40"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV85Stub.so",
+                                                    "path":  "runtimes/qnn-v85/libQnnHtpV85Stub.so",
+                                                    "size":  875568,
+                                                    "sha256":  "8c3636f34ff763d872623172e192b64983e0578d124e5b73f064c28e372f3874"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v85/libQnnSystem.so",
+                                                    "size":  4125232,
+                                                    "sha256":  "199371bf2d3e61188bdfd19fbc6c34273d53ba11794444d85ef60e482807ce54"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v85/libQnnTFLiteDelegate.so",
+                                                    "size":  1033864,
+                                                    "sha256":  "6629ac9508e1ef40f1a21c8b071a5ace29c1ece5e8034395aa2231ec8b0a7f18"
                                                 }
                                             ]
                               }
