@@ -1,0 +1,74 @@
+{
+    "schema":  1,
+    "packs":  {
+                  "ort":  {
+                              "title":  "ONNX Runtime",
+                              "files":  [
+                                            {
+                                                "name":  "libonnxruntime.so",
+                                                "path":  "runtimes/ort/libonnxruntime.so",
+                                                "size":  17571152,
+                                                "sha256":  "e3233d399e6eec5ec3e15c724fad7ecb826e7a95dc2bb08952ecaffea5e7d952"
+                                            }
+                                        ]
+                          },
+                  "tflite":  {
+                                 "title":  "TFLite CPU/GPU",
+                                 "files":  [
+                                               {
+                                                   "name":  "libtensorflowlite_jni.so",
+                                                   "path":  "runtimes/tflite/libtensorflowlite_jni.so",
+                                                   "size":  4475248,
+                                                   "sha256":  "3ba28ce98b0e6ab7e417b9cc8d9ad0e7e1616ef86dd83cf1ea16ef109a029fa4"
+                                               },
+                                               {
+                                                   "name":  "libtensorflowlite_gpu_jni.so",
+                                                   "path":  "runtimes/tflite/libtensorflowlite_gpu_jni.so",
+                                                   "size":  2585168,
+                                                   "sha256":  "03d7eae3457e3805d7173875e777cb7f79ccf9f837e394ebdb555415a3503c58"
+                                               }
+                                           ]
+                             },
+                  "qnn-v81":  {
+                                  "title":  "Qualcomm QNN HTP V81",
+                                  "files":  [
+                                                {
+                                                    "name":  "libQnnHtp.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnHtp.so",
+                                                    "size":  2778176,
+                                                    "sha256":  "090e993822564851eab1405aff171643b21e644e3f696c95c96f2732aaed813a"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpNetRunExtensions.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnHtpNetRunExtensions.so",
+                                                    "size":  906000,
+                                                    "sha256":  "950421ba9354c68e93fd73aaf37842d5963464292aaaf36aa327cc002a8f0064"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV81Stub.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnHtpV81Stub.so",
+                                                    "size":  755464,
+                                                    "sha256":  "f85cc467bda23b8253f085c4fa2680a1428e5b94c6c5a3e572abaa20c5b13ba1"
+                                                },
+                                                {
+                                                    "name":  "libQnnHtpV81Skel.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnHtpV81Skel.so",
+                                                    "size":  11797220,
+                                                    "sha256":  "028a355cc9cd612984ea25f587aa158e05f2022e6cf966cb73363b949b718827"
+                                                },
+                                                {
+                                                    "name":  "libQnnSystem.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnSystem.so",
+                                                    "size":  2983560,
+                                                    "sha256":  "7e69258e1278cc9b2bb62dbc6e2a52c227a100d6505a13fd6324a87993d0bba8"
+                                                },
+                                                {
+                                                    "name":  "libQnnTFLiteDelegate.so",
+                                                    "path":  "runtimes/qnn-v81/libQnnTFLiteDelegate.so",
+                                                    "size":  1033856,
+                                                    "sha256":  "f118774bfabf78e95239bbcdb251f084bb562c5ff2e989f5db47f6c28133a2f0"
+                                                }
+                                            ]
+                              }
+              }
+}
