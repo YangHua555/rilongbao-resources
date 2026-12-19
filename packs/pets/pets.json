@@ -1,0 +1,45 @@
+{
+    "schema":  1,
+    "files":  [
+                  {
+                      "name":  "click.webp",
+                      "size":  2584134,
+                      "sha256":  "64ea4ad6152f150fb274f6c90a9b96df6d592428fdd367a5042dd4b614338878"
+                  },
+                  {
+                      "name":  "drag.webp",
+                      "size":  2442618,
+                      "sha256":  "f6310197b48d75da3019a54a7ebb8edec7f04c1dbe9fe13e9bde827b22565379"
+                  },
+                  {
+                      "name":  "idle.webp",
+                      "size":  2292866,
+                      "sha256":  "d9a12c07e35c2fc8f77795f5a78926dfb9e8e653be543c668e6761e79373e884"
+                  },
+                  {
+                      "name":  "random.webp",
+                      "size":  2240902,
+                      "sha256":  "05527e1b3141ad13c2a07ba3cad00280441f4e9dc96ea90799783b5943202ff9"
+                  },
+                  {
+                      "name":  "sleep_end.webp",
+                      "size":  2090622,
+                      "sha256":  "3b0b22641bb8d12a2b2b95642abad0d537306456a9265f036e8d7a885e3de8f0"
+                  },
+                  {
+                      "name":  "sleep_loop.webp",
+                      "size":  1674080,
+                      "sha256":  "22d6b184f68c44cf98c29e758b8e8cfda3e8ebb16b85205efa1e09fdf9adf213"
+                  },
+                  {
+                      "name":  "sleep_start.webp",
+                      "size":  1861698,
+                      "sha256":  "0dc0ee4b328fd994b01ac7302f0dd277a4a7b27d3cbfdee36111c41628cdb2e3"
+                  },
+                  {
+                      "name":  "turn.webp",
+                      "size":  2231542,
+                      "sha256":  "afdd3c693d1846aa1d601de5de61c705422ee0368e59e3dd01cc0c802898d3bb"
+                  }
+              ]
+}
