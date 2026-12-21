@@ -66,6 +66,45 @@
                                        "size":  244,
                                        "sha256":  "d5828ea29309ba31a9c77640ae80043db282bf52bc5b4e265c45de1a7406d62e"
                                    }
+                   },
+                   {
+                       "id":  "rlb-body-head-256-qnn",
+                       "title":  "无畏紫-256-QNN",
+                       "description":  "头身检测模型 · 256输入 · QNN NPU · 加密模型",
+                       "author":  "RiLongbao",
+                       "version":  1,
+                       "format":  "qnn",
+                       "encrypted":  {
+                                         "path":  "online-models/body-head-256-qnn.qnn.enc",
+                                         "size":  9875492,
+                                         "sha256":  "059ed89e483ab149729d4488d63f275e56ed7e5ba6beaa00f67024247911f99a"
+                                     }
+                   },
+                   {
+                       "id":  "rlb-body-pose256-int8",
+                       "title":  "身体+13pose-256-INT8",
+                       "description":  "身体13点姿态模型 · 256输入 · ONNX INT8 · 加密模型",
+                       "author":  "RiLongbao",
+                       "version":  1,
+                       "format":  "onnx",
+                       "encrypted":  {
+                                         "path":  "online-models/body-13pose-256-int8.onnx.enc",
+                                         "size":  3567846,
+                                         "sha256":  "b925c3c572b52527fa0c8495a051d3ed38fcdc86b9f09cb99ab15769f93d98df"
+                                     }
+                   },
+                   {
+                       "id":  "rlb-body-pose256-onnx",
+                       "title":  "身体+13pose-256-ONNX",
+                       "description":  "身体13点姿态模型 · 256输入 · ONNX FP32 · 加密模型",
+                       "author":  "RiLongbao",
+                       "version":  1,
+                       "format":  "onnx",
+                       "encrypted":  {
+                                         "path":  "online-models/body-13pose-256-fp32.onnx.enc",
+                                         "size":  12943367,
+                                         "sha256":  "e03f214fb8ff09dadf909930a1988d2e58e9f8dc3269f68dd5a3c56b1161c5f6"
+                                     }
                    }
                ]
 }
