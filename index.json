@@ -39,6 +39,24 @@
                                          "size":  12943367,
                                          "sha256":  "e03f214fb8ff09dadf909930a1988d2e58e9f8dc3269f68dd5a3c56b1161c5f6"
                                      }
+                   },
+                   {
+                       "id":  "rlb-jingliang-zi-256-ncnn",
+                       "title":  "精良-紫",
+                       "description":  "精良紫检测模型 · 256输入 · NCNN · 加密模型",
+                       "author":  "RiLongbao",
+                       "version":  1,
+                       "format":  "ncnn",
+                       "encryptedParam":  {
+                                              "path":  "online-models/jingliang-zi-256-ncnn.param.enc",
+                                              "size":  24260,
+                                              "sha256":  "379bb5f97d913fe0870130d3a9877b98490f6ddcad9855a0c7cf1c29f8fb0f70"
+                                          },
+                       "encryptedBin":  {
+                                            "path":  "online-models/jingliang-zi-256-ncnn.bin.enc",
+                                            "size":  18874044,
+                                            "sha256":  "00aedaf1a56f62ee6b6c5084f3d51ff03914fae98f1f63f3dbf287a4d5413c59"
+                                        }
                    }
                ]
 }
