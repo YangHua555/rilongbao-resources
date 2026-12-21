@@ -1,8 +1,8 @@
 {
     "version":  "1.1",
-    "url":  "https://fastly.jsdelivr.net/gh/YangHua555/rilongbao-resources@dbef1f3929d20629fe298de5de76ec9ba8aa40a5/apk/rilongbao-v1.1.apk.bin",
-    "size":  11826860,
-    "sha256":  "a3ca087a3322ecaebbcba0ce3e6c0c6a7ebdfd5d481c18cd27c1651f1b019bd9",
+    "url":  "https://fastly.jsdelivr.net/gh/YangHua555/rilongbao-resources@06c51081bba69c0f1490765c1945e82e76304bde/apk/rilongbao-v1.1.apk.bin",
+    "size":  11830956,
+    "sha256":  "5b06402df58c166e7a9247aa4e073edad26fe7553a8bab75650b07afb488ee9e",
     "notes":  [
                   "更新公告“去下载”改为直接从 GitHub 下载更新包，下载校验后进入安装",
                   "模型管理、在线模型与更新公告等问题修复"
