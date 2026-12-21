@@ -1,8 +1,8 @@
 {
-    "version":  "1.0",
-    "url":  "https://fastly.jsdelivr.net/gh/YangHua555/rilongbao-resources@06c51081bba69c0f1490765c1945e82e76304bde/apk/rilongbao-v1.1.apk.bin",
-    "size":  11830956,
-    "sha256":  "5b06402df58c166e7a9247aa4e073edad26fe7553a8bab75650b07afb488ee9e",
+    "version":  "1.1",
+    "url":  "https://fastly.jsdelivr.net/gh/YangHua555/rilongbao-resources@27549be2956cfcc65180e7e0522e160435d96274/apk/rilongbao-v1.1.apk.bin",
+    "size":  11843244,
+    "sha256":  "c8f1a1574493febdb2756908c423e240eb69eacd1e58bd2614ef9f59aa382e08",
     "notes":  [
                   "使用者的任何行为和造成的任何损失与作者无关",
                   "当前只是用于测试，请在24小时内删除本应用"
